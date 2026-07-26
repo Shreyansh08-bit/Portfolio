@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shreyansh Singh Chauhan | Interactive Portfolio</title>
+    <meta
+      name="description"
+      content="Interactive portfolio of Shreyansh Singh Chauhan: robotics, control systems, space elevator research, embedded systems, AI, and energy projects."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Shreyansh portfolio home">
+        <span class="brand-mark">SC</span>
+        <span>Shreyansh</span>
+      </a>
+      <nav class="nav" aria-label="Portfolio sections">
+        <a href="#missions">Missions</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#skills">Systems</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Electrical Engineer + Robotics Builder</p>
+          <h1>Shreyansh Singh Chauhan</h1>
+          <p class="hero-text">
+            I build physical intelligence: robots that walk, drones guided by
+            brain signals, microbots steered by magnetic fields, and power
+            systems for ideas as wild as a space elevator climber.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#missions">Launch Portfolio</a>
+            <a class="button ghost" href="mailto:cshraiyansh@gmail.com">Email Me</a>
+          </div>
+        </div>
+
+        <aside class="profile-console" aria-label="Profile console">
+          <div class="photo-slot">
+            <img src="assets/shreyansh-photo.jpeg" alt="Shreyansh speaking at a podium" />
+            <div class="photo-orbit"></div>
+            <span>Live Profile Feed</span>
+          </div>
+          <dl>
+            <div>
+              <dt>Base</dt>
+              <dd>Shahdol, Madhya Pradesh</dd>
+            </div>
+            <div>
+              <dt>Degree</dt>
+              <dd>B.Tech Electrical Engineering, NIT Hamirpur</dd>
+            </div>
+            <div>
+              <dt>Current role</dt>
+              <dd>Assistant Manager, Electrical Systems at JSW Energy</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="signal-strip" aria-label="Career highlights">
+        <button class="signal" data-target="space">155% torque increase</button>
+        <button class="signal" data-target="microbot">96.56% tracking accuracy</button>
+        <button class="signal" data-target="gesture">97.5% gesture tracking</button>
+        <button class="signal" data-target="robosoc">4,000+ event participants</button>
+      </section>
+
+      <section class="section" id="missions">
+        <div class="section-heading">
+          <p class="eyebrow">Interactive Project Deck</p>
+          <h2>Pick A System To Explore</h2>
+        </div>
+
+        <div class="filters" aria-label="Project filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="research">Research</button>
+          <button class="filter" data-filter="robotics">Robotics</button>
+          <button class="filter" data-filter="ai">AI</button>
+          <button class="filter" data-filter="energy">Energy</button>
+        </div>
+
+        <div class="command-console" aria-label="Mission controls">
+          <button class="button primary" id="randomMission" type="button">Random Mission</button>
+          <button class="button ghost" id="pulseMode" type="button">Pulse Map</button>
+          <div class="console-readout" id="consoleReadout">System online. Select any node to inspect the build.</div>
+          <div class="power-meter" aria-hidden="true"><span id="powerLevel"></span></div>
+        </div>
+
+        <div class="mission-layout">
+          <div class="mission-map" aria-label="Animated mission map">
+            <div class="map-grid"></div>
+            <button class="map-node active" data-project="space" style="--x: 52%; --y: 16%">Space Elevator</button>
+            <button class="map-node" data-project="brain" style="--x: 23%; --y: 38%">Brain Drone</button>
+            <button class="map-node" data-project="microbot" style="--x: 67%; --y: 45%">Microbots</button>
+            <button class="map-node" data-project="jsw" style="--x: 50%; --y: 54%">JSW Energy</button>
+            <button class="map-node" data-project="slam" style="--x: 37%; --y: 68%">2D SLAM</button>
+            <button class="map-node" data-project="isro" style="--x: 76%; --y: 76%">ISRO Arm</button>
+          </div>
+
+          <article class="project-panel" id="projectPanel" aria-live="polite"></article>
+        </div>
+
+        <div class="project-grid" id="projectGrid"></div>
+      </section>
+
+      <section class="section split" id="timeline">
+        <div class="section-heading">
+          <p class="eyebrow">Trajectory</p>
+          <h2>From Workshop Floors To Space Systems</h2>
+        </div>
+        <div class="timeline">
+          <button class="time-card" data-year="2026">
+            <span>Now</span>
+            <strong>JSW Energy</strong>
+            <small>Electrical design, commissioning, O&M across hydro projects.</small>
+          </button>
+          <button class="time-card" data-year="2025">
+            <span>2025</span>
+            <strong>ISEC research intern</strong>
+            <small>Motor optimization and energy transfer for space elevator climbers.</small>
+          </button>
+          <button class="time-card" data-year="2024">
+            <span>2024</span>
+            <strong>Theranautilus + thesis</strong>
+            <small>Microbot tracking, magnetic control, and approximation-free nonlinear control.</small>
+          </button>
+          <button class="time-card" data-year="2023">
+            <span>2023</span>
+            <strong>IISc + ISRO</strong>
+            <small>Digital lock-in amplifier, rheometer, and robotic bowl-cleaning system.</small>
+          </button>
+        </div>
+      </section>
+
+      <section class="section lab" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Systems Toolkit</p>
+          <h2>What I Build With</h2>
+        </div>
+        <div class="skill-rack">
+          <div>
+            <h3>Core</h3>
+            <p>Robotics, embedded systems, control systems, signal processing, power electronics</p>
+          </div>
+          <div>
+            <h3>Code</h3>
+            <p>C++, Python, MATLAB, Verilog</p>
+          </div>
+          <div>
+            <h3>Robotics</h3>
+            <p>ROS2, Gazebo, RViz, URDF, TF, SLAM, EKF, GMapping</p>
+          </div>
+          <div>
+            <h3>Perception</h3>
+            <p>OpenCV, image processing, optical flow, stereo vision</p>
+          </div>
+          <div>
+            <h3>Platforms</h3>
+            <p>Arduino, NodeMCU, BeagleBone, Raspberry Pi, Jetson Nano, STM32, 8085</p>
+          </div>
+          <div>
+            <h3>AI/ML</h3>
+            <p>MLP neural networks, supervised and unsupervised learning</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section vault" id="vault">
+        <div class="section-heading">
+          <p class="eyebrow">Evidence Vault</p>
+          <h2>Reports, Proofs, And Project Media</h2>
+        </div>
+        <div class="vault-grid" id="vaultGrid"></div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div>
+          <p class="eyebrow">Open Channel</p>
+          <h2>Let's Build The Impossible-Looking Thing.</h2>
+          <p>
+            I am interested in robotics, intelligent machines, control systems,
+            embedded platforms, and energy systems that turn ambitious hardware
+            into working reality.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:cshraiyansh@gmail.com">cshraiyansh@gmail.com</a>
+          <a class="button ghost" href="tel:+919575759393">+91 9575759393</a>
+          <a class="button ghost" href="https://www.linkedin.com/in/shraiyansh-chauhan-b47769166">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="modal" aria-hidden="true">
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="close" id="closeModal" aria-label="Close project details">x</button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
